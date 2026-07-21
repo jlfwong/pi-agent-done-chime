@@ -5,10 +5,11 @@
  * waiting for your input. The chime is suppressed when you abort a run yourself
  * (Esc) — you already know it stopped because you stopped it.
  *
- * Bundled sound: "Pleasing Bell" by Spring Spring (OpenGameArt, CC0 1.0 /
- * public domain), normalized to peak -6 dB / mean -21 dB so it is clearly
- * audible without being harsh. See CREDITS.md and the original at
- * https://opengameart.org/content/pleasing-bell-sound-effect
+ * Bundled sound: "Counter bell #1" by Joseph SARDIN (BigSoundBank, CC0 /
+ * public domain), trimmed to ~3.52 s, scaled to 15% of the source level with
+ * 40 ms attack and a 3 s exponential ease-out after the initial ring. See
+ * CREDITS.md and the original at
+ * https://bigsoundbank.com/counter-bell-s0479.html
  *
  * Commands:
  *   /chime        Toggle the chime on/off

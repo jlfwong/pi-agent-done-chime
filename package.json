@@ -1,6 +1,6 @@
 {
   "name": "pi-agent-done-chime",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Plays a pleasant chime when the pi agent settles after finishing work. Suppresses the chime when you abort a run yourself.",
   "keywords": ["pi-package"],
   "license": "MIT",

@@ -9,13 +9,14 @@ finished and needs your attention.
 
 ## Sound
 
-Bundled CC0 sound: **"Pleasing Bell"** by Spring Spring, from
-[OpenGameArt](https://opengameart.org/content/pleasing-bell-sound-effect)
-(license CC0 1.0 — public domain, no attribution required).
+Bundled CC0 sound: **Counter bell #1** by Joseph SARDIN, from
+[BigSoundBank](https://bigsoundbank.com/counter-bell-s0479.html)
+(license CC0 — public domain, no attribution required).
 
-Amplified from the original (peak −24 dB) to **peak −6 dB / mean −21 dB** so it
-is clearly audible without being harsh. See [CREDITS.md](./CREDITS.md) for full
-attribution and license details.
+Processed with `ffmpeg`: trimmed to ~3.52 s, scaled to **15% of the source
+level** (peak ~−17 dB), with **40 ms attack** and a **3 s exponential
+ease-out** (starting at 0.48 s) that drops smoothly to silence. See
+[CREDITS.md](./CREDITS.md) for full attribution and license details.
 
 ## Install
 
